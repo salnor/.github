@@ -21,7 +21,8 @@
 
 | Product | What it is | Status |
 |---|---|---|
-| **[Salnor Kit](https://salnor.dev/kit/)** | A production-ready NestJS starter: auth, roles, rate limits, Prisma and tests, documented. | Launching |
+| **[Salnor Kit](https://salnor.dev/kit/)** | A production-ready NestJS starter: auth, roles, rate limits, Prisma and tests, documented. | Available · [Buy Salnor Kit](https://salnor.dev/kit) |
+| **[Salnor Kit Lite](https://github.com/salnor/salnor-kit-lite)** | A clean, modern NestJS starter with typed config, request IDs, health checks, Docker and CI. | Free · MIT |
 | **Salnor Notes** | Technical writing in Arabic and English, from the real build of every product. | Starting |
 | **Salnor Flow** | Ready-made automations for small businesses. | Coming soon |
 | **Salnor Desk** | A focused SaaS for one industry. | Coming soon |
